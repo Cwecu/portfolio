@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nicholas Lawson | GIS Analyst Portfolio</title>
+    <title>Nicholas Lawson | GIS Consultant (Public Health) & GIS Analyst</title>
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -118,15 +118,15 @@
         <img src="./profile.jpg.jfif" alt="Nicholas Lawson" class="profile-img" />
         <div class="profile-content">
             <h1>Nicholas Lawson</h1>
-            <div class="current-titles">GIS Analyst</div>
-            <p>I am <strong>Nicholas Lawson</strong>, a GIS Analyst with a strong foundation in geospatial data analysis, research, and project coordination. I have experience using tools such as ArcGIS Pro, QGIS and spatial analysis techniques to support data-driven decision-making. With a diverse background in education, business development, and client engagement, I bring a well-rounded perspective to geospatial projects. I am eager to apply my growing expertise in GIS to solve complex problems and contribute meaningfully to your organization's spatial initiatives.</p>
+            <div class="current-titles">GIS Consultant (Public Health) & GIS Analyst</div>
+            <p>I am <strong>Nicholas Lawson</strong>, a GIS Analyst with a strong foundation in geospatial data analysis, research, and project coordination. I have experience using tools such as ArcGIS Online, ArcGIS Pro, QGIS and spatial analysis techniques to support data-driven decision-making. With a diverse background in education, business development, and client engagement, I bring a well-rounded perspective to geospatial projects. I am eager to apply my growing expertise in GIS to solve complex problems and contribute meaningfully to your organization's spatial initiatives.</p>
         </div>
     </div>
 
     <h2>💼 Professional Experience</h2>
     
     <div class="card">
-        <h3>GIS Analyst</h3>
+        <h3>GIS Consultant (Public Health)</h3><p><strong>Texans for Safe and Drug-Free Youth Coalition | Austin, TX | January 2026 – Present</strong></p><ul><li>Built interactive dashboards and ArcGIS StoryMaps for Angelina County and Travis County (Austin) presenting retail-outlet density and proximity to youth-serving locations and restricted areas.</li><li>Contributed to a public-facing crime data dashboard using police call-for-service data across Austin's council districts, supporting public transparency and district-level insight.</li><li>Geocoded, cleaned, and processed project data — including records without usable locations — and managed the underlying datasets so they could be mapped, filtered, and displayed reliably.</li><li>Refined dashboard and StoryMap products through multiple rounds of stakeholder feedback until final approval.</li></ul><h3>GIS Analyst</h3>
         <p><strong>Sedgwick County | Wichita, KS | Present</strong></p>
         <ul>
             <li>Support Emergency Communications operations through spatial analysis and mapping solutions.</li>
@@ -151,7 +151,7 @@
     <h2>🚀 Featured Projects</h2>
 
     <div class="card">
-        <h2>📊 Project 1: Youth Substance Exposure Dashboard & Story Map</h2>
+        <h2>📊 Project 1: Angelina County Retail Environment StoryMap — Texas</h2>
         <div class="highlight-box">
             <h3>Case Study:</h3>
             <p><strong>Problem:</strong> Public health advocates needed a spatial platform to visualize alcohol and hemp retailer density near schools and youth centers to support legislative changes.</p>
@@ -179,7 +179,7 @@
     </div>
 
     <div class="card">
-        <h2>🍎 Project 3: Food Access Analysis - DFW Metroplex</h2>
+        <h2>🍎 Project 4: Food Access Analysis - DFW Metroplex</h2>
         <div class="slideshow-container" id="slider-food">
             <img src="./food_desert_map_sample.png.jpg" alt="Food Desert Analysis" class="active">
             <img src="./Food Deserts hotspot.jpg" alt="Hotspot Analysis">
@@ -227,7 +227,7 @@
             <h3>GIS & Spatial Analysis</h3>
             <ul>
                 <li><strong>Software:</strong> ArcGIS Pro, ArcGIS Online, QGIS</li>
-                <li><strong>Analysis:</strong> Network Analyst, Spatial Analyst, 3D Analyst</li>
+                <li><strong>Data Work:</strong> Geocoding, Data Cleaning & Processing, Data Management</p><p><strong>Analysis:</strong> Network Analyst, Spatial Analyst, 3D Analyst</li>
                 <li><strong>Statistics:</strong> GWR, Hotspot Analysis, Spatial Autocorrelation</li>
                 <li><strong>Remote Sensing:</strong> LiDAR processing, Image classification</li>
             </ul>
@@ -235,7 +235,7 @@
         <div class="skill-category">
             <h3>Web GIS & Development</h3>
             <ul>
-                <li><strong>Platforms:</strong> Experience Builder, Dashboards, Story Maps</li>
+                <li><strong>Platforms (ArcGIS Online):</strong> Experience Builder, Dashboards, Story Maps</li>
                 <li><strong>Programming:</strong> Python (ArcPy), SQL</li>
                 <li><strong>Data Visualization:</strong> Cartographic Design, Executive Reporting</li>
             </ul>
