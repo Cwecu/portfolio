@@ -119,7 +119,7 @@
         <div class="profile-content">
             <h1>Nicholas Lawson</h1>
             <div class="current-titles">GIS Consultant (Public Health) & GIS Analyst</div>
-            <p>I am <strong>Nicholas Lawson</strong>, a GIS Analyst with a strong foundation in geospatial data analysis, research, and project coordination. I have experience using tools such as ArcGIS Online, ArcGIS Pro, QGIS and spatial analysis techniques to support data-driven decision-making. With a diverse background in education, business development, and client engagement, I bring a well-rounded perspective to geospatial projects. I am eager to apply my growing expertise in GIS to solve complex problems and contribute meaningfully to your organization's spatial initiatives.</p>
+            <p>ArcGIS Online dashboards, StoryMaps, and Experience Builder applications for non-technical partners — backed by geocoding, data processing, and data management.</p><p>I am <strong>Nicholas Lawson</strong>, a GIS Analyst with a strong foundation in geospatial data analysis, research, and project coordination. I have experience using tools such as ArcGIS Online, ArcGIS Pro, QGIS and spatial analysis techniques to support data-driven decision-making. With a diverse background in education, business development, and client engagement, I bring a well-rounded perspective to geospatial projects. I am eager to apply my growing expertise in GIS to solve complex problems and contribute meaningfully to your organization's spatial initiatives.</p>
         </div>
     </div>
 
@@ -127,7 +127,7 @@
     
     <div class="card">
         <h3>GIS Consultant (Public Health)</h3><p><strong>Texans for Safe and Drug-Free Youth Coalition | Austin, TX | January 2026 – Present</strong></p><ul><li>Built interactive dashboards and ArcGIS StoryMaps for Angelina County and Travis County (Austin) presenting retail-outlet density and proximity to youth-serving locations and restricted areas.</li><li>Contributed to a public-facing crime data dashboard using police call-for-service data across Austin's council districts, supporting public transparency and district-level insight.</li><li>Geocoded, cleaned, and processed project data — including records without usable locations — and managed the underlying datasets so they could be mapped, filtered, and displayed reliably.</li><li>Refined dashboard and StoryMap products through multiple rounds of stakeholder feedback until final approval.</li></ul><h3>GIS Analyst</h3>
-        <p><strong>Sedgwick County | Wichita, KS | Present</strong></p>
+        <p><strong>Sedgwick County GIS | Wichita, KS | October 2025 – Present</strong></p>
         <ul>
             <li>Support Emergency Communications operations through spatial analysis and mapping solutions.</li>
             <li>Developed optimized snow route maps for Public Works Department to improve winter weather response efficiency.</li>
@@ -137,16 +137,7 @@
         </ul>
     </div>
 
-    <div class="card">
-        <h3>GIS Consultant / Analyst</h3>
-        <p><strong>Texans for Safe and Drug-Free Youth | Present</strong></p>
-        <ul>
-            <li>Designed and developed interactive ArcGIS Online dashboard tracking youth exposure to alcohol and hemp outlets across Texas.</li>
-            <li>Created comprehensive story map to communicate spatial patterns of substance outlet density and youth accessibility.</li>
-            <li>Performed spatial analysis to identify high-risk areas with elevated youth exposure to alcohol and hemp retailers.</li>
-            <li>Delivered web-based GIS tools including Experience Builder applications for non-technical users.</li>
-        </ul>
-    </div>
+    <!-- duplicate consultant card removed -->
 
     <h2>🚀 Featured Projects</h2>
 
@@ -162,7 +153,7 @@
     </div>
 
     <div class="card">
-        <h2>🏥 Project 2: Spatiotemporal Analysis of Texas Liver Disease</h2>
+        <h2>📊 Project 2: Travis County (Austin) Retail Proximity Dashboards & Crime Data Dashboard — Texas</h2><div class="highlight-box"><p><strong>Problem:</strong> Coalition and public stakeholders needed district-by-district insight into retail-outlet proximity across a large metro county, and transparent, district-level views of police call-for-service data.</p><p><strong>Tools Used:</strong> ArcGIS Online, ArcGIS Dashboards, ArcGIS Hub, ArcGIS StoryMaps, Experience Builder</p><p><strong>Results:</strong> Led spatial analysis of retail-outlet proximity across all 10 Austin council districts, verifying thousands of outlets; built an interactive dashboard and a Hub site with a StoryMap for stakeholders; contributed to a crime data dashboard using police call-for-service data. Underlying work included geocoding records without usable locations, data cleaning and processing, and ongoing data management.</p><p><strong>Impact:</strong> Supports public transparency and district-level, evidence-based decision-making for partners and residents.</p><p><em>(Project visuals and data are covered by a confidentiality agreement and are not shown here.)</em></p></div></div><div class="project-card"><h2>🏥 Project 3: Spatiotemporal Analysis of Texas Liver Disease</h2>
         <div class="slideshow-container" id="slider-liver">
             <img src="./liver_disease_hotspot_sample.png.jpg" alt="Liver Disease Hotspot" class="active">
             <img src="./AADR 2001-2007.jpg" alt="AADR 2001-2007">
@@ -195,7 +186,7 @@
     </div>
 
     <div class="card">
-        <h2>📈 Project 4: GWR Analysis - Chronic Disease & Food Environment</h2>
+        <h2>📈 Project 5: GWR Analysis - Chronic Disease & Food Environment</h2>
         <div class="slideshow-container" id="slider-gwr">
             <img src="./GWR and Obesity.jpg" alt="Obesity GWR" class="active">
             <img src="./GWR and Diabtes.jpg" alt="Diabetes GWR">
@@ -211,7 +202,7 @@
     </div>
 
     <div class="card">
-        <h2>🏗️ Project 5: Automated Population Estimation via LiDAR</h2>
+        <h2>🏗️ Project 6: Automated Population Estimation via LiDAR</h2>
         <div class="highlight-box">
             <h3>Case Study:</h3>
             <p><strong>Problem:</strong> Municipal departments need cost-effective population estimates between decennial census updates for infrastructure planning.</p>
@@ -226,8 +217,8 @@
         <div class="skill-category">
             <h3>GIS & Spatial Analysis</h3>
             <ul>
-                <li><strong>Software:</strong> ArcGIS Pro, ArcGIS Online, QGIS</li>
-                <li><strong>Data Work:</strong> Geocoding, Data Cleaning & Processing, Data Management</p><p><strong>Analysis:</strong> Network Analyst, Spatial Analyst, 3D Analyst</li>
+                <li><strong>Software:</strong> ArcGIS Online, ArcGIS Pro, QGIS</li>
+                <li><strong>Data Work:</strong> Geocoding, Data Cleaning & Processing, Data Management</li><li><strong>Analysis:</strong> Network Analyst, Spatial Analyst, 3D Analyst, Vehicle Routing Problem (VRP)</li>
                 <li><strong>Statistics:</strong> GWR, Hotspot Analysis, Spatial Autocorrelation</li>
                 <li><strong>Remote Sensing:</strong> LiDAR processing, Image classification</li>
             </ul>
@@ -235,7 +226,7 @@
         <div class="skill-category">
             <h3>Web GIS & Development</h3>
             <ul>
-                <li><strong>Platforms (ArcGIS Online):</strong> Experience Builder, Dashboards, Story Maps</li>
+                <li><strong>Platforms (ArcGIS Online):</strong> Experience Builder, ArcGIS Dashboards, ArcGIS StoryMaps, ArcGIS Hub, Web Maps and Apps</li>
                 <li><strong>Programming:</strong> Python (ArcPy), SQL</li>
                 <li><strong>Data Visualization:</strong> Cartographic Design, Executive Reporting</li>
             </ul>
