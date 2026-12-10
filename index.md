@@ -129,11 +129,11 @@
         <h3>GIS Consultant (Public Health)</h3><p><strong>Texans for Safe and Drug-Free Youth Coalition | Austin, TX | January 2026 – Present</strong></p><ul><li>Built interactive dashboards and ArcGIS StoryMaps for Angelina County and Travis County (Austin) presenting retail-outlet density and proximity to youth-serving locations and restricted areas.</li><li>Contributed to a public-facing crime data dashboard using police call-for-service data across Austin's council districts, supporting public transparency and district-level insight.</li><li>Geocoded, cleaned, and processed project data — including records without usable locations — and managed the underlying datasets so they could be mapped, filtered, and displayed reliably.</li><li>Refined dashboard and StoryMap products through multiple rounds of stakeholder feedback until final approval.</li></ul><h3>GIS Analyst</h3>
         <p><strong>Sedgwick County GIS | Wichita, KS | October 2025 – Present</strong></p>
         <ul>
-            <li>Support Emergency Communications operations through spatial analysis and mapping solutions.</li>
-            <li>Developed optimized snow route maps for Public Works Department to improve winter weather response efficiency.</li>
-            <li>Created construction project maps to support infrastructure planning and decision-making processes.</li>
-            <li>Collaborate with multiple county departments to deliver timely GIS products for operational needs.</li>
-            <li>Maintain and update critical infrastructure datasets for emergency response coordination.</li>
+            <li>Develop and maintain an ArcPy automation that generates placeholder building footprints for new county addresses and publishes biweekly to an enterprise geodatabase and ArcGIS Online.</li>
+            <li>Perform NG911 GIS data quality control for regional data distribution.</li>
+            <li>Produce parcel/CAMA and special-assessment-district maps in ArcGIS Pro using Python scripting and table joins.</li>
+            <li>Built a large-format hex-grid tabletop-exercise map series and supporting dashboard for the county Emergency Operations Center.</li>
+            <li>Co-developing a Network Analyst Vehicle Routing Problem automation paired with Field Maps for field-inspection routing.</li>
         </ul>
     </div>
 
@@ -145,10 +145,9 @@
         <h2>📊 Project 1: Angelina County Retail Environment StoryMap — Texas</h2>
         <div class="highlight-box">
             <h3>Case Study:</h3>
-            <p><strong>Problem:</strong> Public health advocates needed a spatial platform to visualize alcohol and hemp retailer density near schools and youth centers to support legislative changes.</p>
-            <p><strong>Tools Used:</strong> ArcGIS Online, ArcGIS Dashboards, <strong>Experience Builder</strong>, and Story Maps.</p>
-            <p><strong>Results:</strong> Developed a multi-layered interactive suite allowing real-time filtering of statewide outlet data and proximity analysis.</p>
-            <p><strong>Impact:</strong> Actively used by advocacy organizations for evidence-based policy recommendations to Texas state legislators.</p>
+            <p><strong>Problem:</strong> A county coalition needed a clear, public-friendly way to show how alcohol, tobacco, vape, and hemp retail outlets are distributed, where they sit near youth-serving locations and restricted areas, and how traffic crashes relate to that environment.</p>
+            <p><strong>Tools Used:</strong> ArcGIS Online, ArcGIS StoryMaps, Experience Builder, ArcGIS Dashboards</p>
+            <p><strong>Results:</strong> Built and iteratively refined an ArcGIS StoryMap with outlet-density mapping, restricted-zone proximity analysis, and a traffic-exposure section with toggleable fatal and non-fatal crash layers built in Experience Builder, so readers can switch maps inside the StoryMap. Final product approved by stakeholders with no further edits.</p><p><strong>Impact:</strong> Gives coalition partners and community members an evidence-based, easy-to-explore picture of the local retail environment to support prevention planning.</p><p><em>(Project visuals and data are covered by a confidentiality agreement and are not shown here.)</em></p>
         </div>
     </div>
 
